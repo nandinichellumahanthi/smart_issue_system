@@ -1,0 +1,12 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+backend/
+frontend/
+*.zip
+.env*
+.env
+.env.*
+!.env.example
